@@ -55,8 +55,10 @@ export function fmtPct(value: number | null | undefined, digits = 1): string {
 
 export function fmtSignedPct(value: number | null | undefined, digits = 1): string {
   if (value === null || value === undefined || !Number.isFinite(value)) return "—";
-  const sign = value > 0 ? "+" : "";
-  return `${sign}${fmtNumber(value, digits)}%`;
+  const rounded = Number(value.toFixed(digits));
+  if (rounded === 0) return `${fmtNumber(0, digits)}%`;
+  const sign = rounded > 0 ? "+" : "";
+  return `${sign}${fmtNumber(rounded, digits)}%`;
 }
 
 export function fmtDate(iso: string, lang: Lang): string {

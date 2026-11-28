@@ -73,7 +73,7 @@ npm start          # production server
 ```bash
 npm run typecheck  # tsc --noEmit
 npm run lint       # eslint .
-npm test           # Vitest：27 個單元測試（FX 數學、放大單位、分位、渠道比較、watchlist）
+npm test           # Vitest：34 個單元測試（FX 數學、放大單位、分位、渠道比較、watchlist、格式化）
 npx playwright test  # E2E：1440×900 / 980×1400 / 390×844
 ```
 
