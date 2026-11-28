@@ -291,7 +291,7 @@ export default function Calculator({
             className="rounded-xl border border-emerald-200 bg-gradient-to-r from-emerald-50 to-teal-50 px-3.5 py-2.5"
             data-testid="calc-verdict"
           >
-            <p className="text-[11px] font-semibold uppercase tracking-wide text-emerald-700">{t(lang, "savesYou")}</p>
+            <p className="text-[11px] font-semibold uppercase tracking-wide text-emerald-700">{t(lang, "betterChoice")}</p>
             <p className="tnum mt-0.5 break-words text-sm font-bold text-emerald-900">{verdict}</p>
           </div>
 

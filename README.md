@@ -5,6 +5,9 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-06b6d4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald)](LICENSE)
+[![Live](https://img.shields.io/badge/Live-hkfx--pulse.vercel.app-000?logo=vercel&logoColor=white)](https://hkfx-pulse.vercel.app)
+
+**Live demo → [hkfx-pulse.vercel.app](https://hkfx-pulse.vercel.app)**（Vercel Functions 跑 `hkg1` 香港區）
 
 香港金管局（HKMA）每日港元匯率儀表板：17 種貨幣的即時價位、90 日歷史分位、走勢圖，
 同一個雙向兌換計算機，直接比較「銀行電匯／找換店價差」同「信用卡海外簽賬手續費（FCC）＋回贈」
